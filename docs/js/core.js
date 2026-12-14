@@ -123,9 +123,7 @@
 
   // ---------- data ----------
   const DATA = {
-    base() {
-      return "BASE_DEBUG";
-    },
+    base() { return ""; },
     async books() {
       const url = DATA.base() + "data/books.json?v=" + (window.__ASSET_VER__ || "1");
       let j = null;
