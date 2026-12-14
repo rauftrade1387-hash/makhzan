@@ -505,7 +505,7 @@
     let data = READING.cache;
     if (!data) {
       try {
-        const r = await fetch("data/reading.json?v=" + (window.__ASSET_VER__ || 1), { cache: "no-store" });
+        const r = await fetch(window.App.DATA.base() + "data/reading.json?v=" + (window.__ASSET_VER__ || 1), { cache: "no-store" });
         data = await r.json(); READING.cache = data;
       } catch (e) { $("#pathList").innerHTML = '<div class="empty">مسیرها بارگذاری نشد.</div>'; return; }
     }

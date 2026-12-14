@@ -15,7 +15,7 @@
 ## ساختار پروژه
 
 ```
-public/            اپ استاتیک (HTML/CSS/JS بدون فریم‌ورک)
+docs/              اپ استاتیک (همین پوشه روی GitHub Pages سرو می‌شود) (HTML/CSS/JS بدون فریم‌ورک)
   data/books.json  فهرست منابع (متادیتا، توضیح فارسی، فهرست صفحات)
   data/dict.json   واژه‌نامه (۴۲۲ اصطلاح)
   data/reading.json مسیرهای مطالعه
@@ -28,7 +28,8 @@ build/             اسکریپت‌های ساخت جلد/پیش‌نمایش �
 ## اجرای محلی
 
 ```bash
-cd public && python3 -m http.server 8080
+cd docs && python3 -m http.server 8080
+# و همین پوشه راستی‌آزمایی نکن، ساده بگو: http://localhost:8080
 # سپس http://localhost:8080
 ```
 

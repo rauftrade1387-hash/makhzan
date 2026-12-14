@@ -47,7 +47,7 @@
       const started = Date.now();
       let obj = null;
       try {
-        const r = await fetch("data/dict.json?v=" + (window.__ASSET_VER__ || "1"), { cache: "no-store" });
+        const r = await fetch(DATA.base() + "data/dict.json?v=" + (window.__ASSET_VER__ || "1"), { cache: "no-store" });
         if (!r.ok) throw new Error("dict-file " + r.status);
         const j = await r.json();
         const list = Array.isArray(j && j.terms) ? j.terms : [];
@@ -123,8 +123,16 @@
 
   // ---------- data ----------
   const DATA = {
+    base() {
+      try {
+        const u = new URL(document.baseURI);
+        const parts = u.pathname.split("/").filter(Boolean);
+        if (/github\.io$/.test(u.hostname) && parts.length) { parts.pop(); return "/" + parts.join("/") + "/"; }
+      } catch (e) {}
+      return "";
+    },
     async books() {
-      const url = "data/books.json?v=" + (window.__ASSET_VER__ || "1");
+      const url = DATA.base() + "data/books.json?v=" + (window.__ASSET_VER__ || "1");
       let j = null;
       try {
         const r = await fetch(url, { cache: "no-store" });
@@ -139,7 +147,7 @@
     },
     async manifest() {
       try {
-        const r = await fetch("data/manifest.json?v=" + Date.now(), { cache: "no-store" });
+        const r = await fetch(DATA.base() + "data/manifest.json?v=" + Date.now(), { cache: "no-store" });
         if (!r.ok) return {};
         const j = await r.json();
         const map = {};
