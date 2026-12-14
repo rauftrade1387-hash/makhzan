@@ -1,0 +1,154 @@
+{
+ "reading": [
+  {
+   "n": "مبانی امنیت شبکه",
+   "t": "Network Security Fundamentals",
+   "a": "NCSC UK",
+   "lang": "فارسی",
+   "pub": "ncsc.gov.uk",
+   "url": "https://www.ncsc.gov.uk/guidance/network-security-fundamentals",
+   "role": "امنیت شبکه",
+   "note": "راهنمای رسمی مرکز ملی امنیت سایبری بریتانیا؛ رایگان و آزاد"
+  },
+  {
+   "n": "آشنایی با شبکه‌های کامپیوتری",
+   "t": "An Introduction to Computer Networks",
+   "a": "Peter L. Dordal",
+   "lang": "فارسی",
+   "pub": "Loyola University Chicago",
+   "url": "https://intronetworks.cs.luc.edu/",
+   "role": "شبکه",
+   "note": "کتاب درسی آزاد دانشگاهی، ۹۶۷ صفحه"
+  },
+  {
+   "n": "مبانی سیستم‌های اطلاعاتی",
+   "t": "Foundations of Information Systems",
+   "a": "OpenStax",
+   "lang": "فارسی",
+   "pub": "openstax.org",
+   "url": "https://openstax.org/details/books/foundations-information-systems",
+   "role": "فناوری اطلاعات",
+   "note": "کتاب درسی آزاد (CC BY)"
+  },
+  {
+   "n": "امنیت سرور و دیوار آتش",
+   "t": "NIST SP 800-123 + SP 800-41",
+   "a": "NIST",
+   "lang": "فارسی",
+   "pub": "nvlpubs.nist.gov",
+   "url": "https://csrc.nist.gov/pubs/sp/800/123/final",
+   "role": "زیرساخت",
+   "note": "دو سند استاندارد رسمی NIST"
+  },
+  {
+   "n": "تست نفوذ قانونمند",
+   "t": "Penetration Testing Execution Standard — آرشیو رسمی",
+   "a": "PTES Project",
+   "lang": "انگلیسی",
+   "pub": "pentest-standard.org / GitHub",
+   "url": "https://github.com/pentest-standard/PTES",
+   "role": "تست نفوذ",
+   "note": "استاندارد آزاد تست نفوذ (آرشیو گیت‌هاب)"
+  },
+  {
+   "n": "افزونهٔ امنیتی DNS و ایمیل",
+   "t": "SPF، DKIM، DMARC — راهنمای رسمی",
+   "a": "NCSC UK",
+   "lang": "فارسی",
+   "pub": "ncsc.gov.uk",
+   "url": "https://www.ncsc.gov.uk/collection/email-security-and-anti-spoofing",
+   "role": "امنیت شبکه",
+   "note": "راهنمای رسمی و آزاد ضد جعل ایمیل"
+  },
+  {
+   "n": "مدیریت تهدید و پاسخ به حادثه",
+   "t": "Incident Response Recommendations (NIST SP 800-61r3)",
+   "a": "NIST",
+   "lang": "فارسی",
+   "pub": "csrc.nist.gov",
+   "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+   "role": "امنیت عملیاتی",
+   "note": "استاندارد رسمی NIST، رایگان"
+  },
+  {
+   "n": "عملیات امنیتی و SIEM",
+   "t": "Applied Incident Response (راهنمای آزاد)",
+   "a": "Applied Incident Response",
+   "lang": "انگلیسی",
+   "pub": "appliedincidentresponse.com",
+   "url": "https://www.appliedincidentresponse.com/",
+   "role": "SOC",
+   "note": "منبع آزاد عملی تیم پاسخ به حادثه"
+  }
+ ],
+ "paths": [
+  {
+   "name": "مسیر کارشناس شبکه",
+   "steps": [
+    [
+     "آشنایی با شبکه‌های کامپیوتری",
+     "https://intronetworks.cs.luc.edu/"
+    ],
+    [
+     "سرفصل‌های CCNA (در PDF همین قفسه)",
+     "https://learningnetwork.cisco.com/s/ccna"
+    ],
+    [
+     "امنیت سرور و دیوار آتش (قفسه)",
+     "https://csrc.nist.gov/pubs/sp/800/123/final"
+    ]
+   ]
+  },
+  {
+   "name": "مسیر کارشناس امنیت",
+   "steps": [
+    [
+     "مبانی امنیت شبکه NCSC (قفسه)",
+     "https://www.ncsc.gov.uk/guidance/network-security-fundamentals"
+    ],
+    [
+     "کنترل‌های NIST SP 800-53 (قفسه)",
+     "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    ],
+    [
+     "پاسخ به حادثه NIST 800-61r3",
+     "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    ]
+   ]
+  },
+  {
+   "name": "مسیر سیاست و امنیت ملی",
+   "steps": [
+    [
+     "قدرت سایبری — مرکز پژوهش‌های مجلس (قفسه)",
+     "https://report.mrc.ir/article_11044.html"
+    ],
+    [
+     "نقض داده در ایران — مجلس (قفسه)",
+     "https://report.mrc.ir/article_11720.html"
+    ],
+    [
+     "چارچوب امنیت سایبری NIST CSF 2.0",
+     "https://www.nist.gov/cyberframework"
+    ]
+   ]
+  },
+  {
+   "name": "مسیر جرم‌یابی دیجیتال",
+   "steps": [
+    [
+     "راهنمای جرم‌یابی ENISA (قفسه)",
+     "https://www.enisa.europa.eu/publications/digital-forensics-handbook"
+    ],
+    [
+     "NIST-SP 800-86 (قفسه)",
+     "https://csrc.nist.gov/pubs/sp/800/86/final"
+    ],
+    [
+     "DFIR در زیرساخت حیاتی NIST IR 8428 (قفسه)",
+     "https://csrc.nist.gov/pubs/ir/8428/final"
+    ]
+   ]
+  }
+ ]
+}

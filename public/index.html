@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="مخزن">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" media="print" onload="this.media='all'">
+<meta name="description" content="مَخزَن — کتابخانهٔ شخصی منابع فناوری اطلاعات و امنیت ملی">
+<title>مَخزَن — کتابخانهٔ فناوری اطلاعات و امنیت ملی</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="splash"><div class="sp-mark">م</div><div class="sp-t">مَخزَن</div></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">م</span>
+    <div>
+      <div class="bt">مَخزَن</div>
+      <div class="bs">کتابخانهٔ فناوری اطلاعات و امنیت ملی</div>
+    </div>
+  </div>
+  <div class="tools">
+    <button class="ibtn" id="btnSync" title="همگام‌سازی با کتابخانه" aria-label="همگام‌سازی">
+      <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3.2-6.9M21 4v5h-5"/></svg>
+    </button>
+    <span class="net" id="netDot" title="وضعیت اتصال"></span>
+  </div>
+</header>
+
+<div class="wrap">
+<main id="view"></main>
+</div>
+
+<nav class="tabbar">
+  <button class="tb on" data-view="shelf"><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zM10 5h4v14h-4zM17 5l3 .8-2.6 13-3-.7z"/></svg><span>قفسه</span></button>
+  <button class="tb" data-view="read"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/></svg><span>در حال خواندن</span></button>
+  <button class="tb" data-view="dict"><svg viewBox="0 0 24 24"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>واژه‌نامه</span></button>
+  <button class="tb" data-view="paths"><svg viewBox="0 0 24 24"><path d="M4 18V8l5 3 4-5 4 4 3-2v10"/></svg><span>مسیرها</span></button>
+  <button class="tb" data-view="about"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.2"/></svg><span>درباره</span></button>
+</nav>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-card" id="sheetCard"></div>
+</div>
+
+<div class="reader" id="reader" aria-hidden="true"></div>
+
+<script>globalThis.__LIGHTVELA_RELEASE_ID__="__LIGHTVELA_RELEASE_ID__";</script>
+<script>window.__ASSET_VER__ = "2";</script>
+<script src="js/shelf-view.js"></script>
+<script src="js/core.js"></script>
+<script src="js/dictionary.js"></script>
+<script src="js/ui.js"></script>
+<script>
+(function boot() {
+  if (window.__booted) return;
+  const go = () => {
+    if (window.__booted) return;
+    if (!(window.UI && window.UI.init)) return;
+    window.__booted = 1;
+    window.UI.init();
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go);
+  else go();
+})();
+</script>
+<script>
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+</script>
+</body>
+</html>
