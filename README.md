@@ -2,7 +2,9 @@
 
 کتابخانهٔ دیجیتال فارسی برای رشتهٔ **فناوری اطلاعات** و حوزهٔ **امنیت ملی** — نسخهٔ وب، قابل نصب روی گوشی (PWA)، با واژه‌نامهٔ اصطلاحات.
 
-**نسخهٔ آنلاین:** https://ws-e207402a014721c4.lightvela.site/
+**نسخهٔ آنلاین:** https://ws-e207402a014721c4.lightvela.site/ · https://rauftrade1387-hash.github.io/makhzan/
+
+**دانلود بستهٔ کامل (سایت + همهٔ PDFها، ۷۶ مگابایت):** [makhzan-site-v1.0.0.zip](https://github.com/rauftrade1387-hash/makhzan/releases/download/v1.0.0/makhzan-site-v1.0.0.zip) — برای اجرای مستقل روی سرور خودت.
 
 ## چه چیزهایی داخلش است
 
