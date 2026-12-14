@@ -127,7 +127,7 @@
       try {
         const u = new URL(document.baseURI);
         const parts = u.pathname.split("/").filter(Boolean);
-        if (/github\.io$/.test(u.hostname)) {
+        if (u.hostname.indexOf("github.io") !== -1) {
           if (parts.length > 1) { parts.pop(); return "/" + parts.join("/") + "/"; }
           return "/";
         }
